@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdTracherWebForm", "AdTracherWebForm\AdTracherWebForm.csproj", "{AE8BE41C-3BAB-473A-ADEE-200014BEF34F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE8BE41C-3BAB-473A-ADEE-200014BEF34F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE8BE41C-3BAB-473A-ADEE-200014BEF34F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE8BE41C-3BAB-473A-ADEE-200014BEF34F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE8BE41C-3BAB-473A-ADEE-200014BEF34F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85AD7188-0927-499A-88D6-57B6972CC3EE}
+	EndGlobalSection
+EndGlobal
